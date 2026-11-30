@@ -1,0 +1,239 @@
+@font-face {
+  font-family: yash;
+  src: url("../fonts/Sitdown.otf");
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+.navBar {
+  background-color: red;
+  font-family: yash;
+}
+.navBarRoutes {
+  gap: 10px;
+  height: 60px;
+}
+.routeName:hover {
+  background-color: rgb(201, 201, 201);
+}
+.routeName {
+  padding: 10px;
+}
+.heroImage {
+  background: url("../images/1.avif");
+  height: 100vh;
+  width: 100vw;
+  background-repeat: no-repeat;
+  background-color: red;
+  /* background-position: 100%; */
+  background-size: cover;
+  position: relative;
+}
+.imgName {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 30px;
+  background-color: black;
+  color: white;
+  padding: 0 30px;
+  transform: translate(-50%, -50%);
+  font-family: yash;
+}
+.para {
+  text-align: justify;
+  width: 60%;
+  margin: 0 auto;
+}
+.img {
+  height: 200px;
+  width: 400px;
+  object-fit: cover;
+}
+.imgTextContainer {
+  gap: 50px;
+  width: 100%;
+}
+.imgPara {
+}
+.number {
+  font-size: 25px;
+}
+.bg-img {
+  background: url("../images/3.avif");
+  height: 50vh;
+  width: 100vw;
+  background-repeat: no-repeat;
+  background-position: 100%;
+  background-size: cover;
+  position: relative;
+}
+.bg-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 45px;
+}
+.bg-img-grid1 {
+  background: url("../images/4.avif");
+  height: 200px;
+  width: 220px;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.bg-img-grid2 {
+  background: url("../images/4.avif");
+  height: 200px;
+  width: 220px;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.bg-img-grid3 {
+  background: url("../images/4.avif");
+  height: 200px;
+  width: 220px;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.bg-img-grid4 {
+  background: url("../images/4.avif");
+  height: 200px;
+  width: 220px;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.bg-img-grid5 {
+  background: url("../images/4.avif");
+  height: 200px;
+  width: 220px;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.bg-img-grid6 {
+  background: url("../images/4.avif");
+  height: 200px;
+  width: 220px;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.bg-img-grid7 {
+  background: url("../images/4.avif");
+  height: 200px;
+  width: 220px;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.bg-img-grid8 {
+  background: url("../images/4.avif");
+  height: 200px;
+  width: 220px;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.img-grid {
+  padding-top: 50px;
+}
+.group-top {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.group-bottom {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.bg-img-grid1:hover {
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+.bg-img-grid2:hover {
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+.bg-img-grid3:hover {
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+.bg-img-grid4:hover {
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+.bg-img-grid5:hover {
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+.bg-img-grid6:hover {
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+.bg-img-grid7:hover {
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+.bg-img-grid8:hover {
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+.button-container {
+  display: flex;
+  /* margin: 0 auto; */
+  justify-content: center;
+  margin-bottom: 10px;
+}
+.button {
+  border: none;
+}
+.button:hover {
+  background-color: rgb(174, 172, 172);
+}
+.footer-bg-img {
+  background: url("../images/12.avif");
+  height: 60vh;
+  width: 100vw;
+  background-position: 100%;
+  background-repeat: no-repeat;
+  background-color: red;
+  background-size: cover;
+  position: relative;
+}
+
+.contact-text-footer {
+  color: white;
+  font-size: 40px;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+  position: absolute;
+}
+.footer-bg-img-2 {
+  height: 300px;
+  width: 40%;
+  background-color: red;
+  background: url("../images/13.avif");
+  background-repeat: no-repeat;
+  background-position: 100%;
+  background-size: cover;
+}
+.footer-form {
+  height: 300px;
+  width: 40%;
+  background-color: red;
+}
+.footer-img-formContainer {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
