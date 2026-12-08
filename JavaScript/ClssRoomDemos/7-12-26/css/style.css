@@ -1,0 +1,49 @@
+.element{
+    margin:20px 0;
+    width:320px;
+    height:50px;
+    border:5px solid #000;
+}
+#name-holder{
+    width:320px;
+    padding:20px;
+    border:5px solid #000;
+}
+input{
+    width:320px;
+    height:40px;
+    border:1px solid #2a2b2b;
+    margin:20px;
+    box-sizing: border-box;
+    padding:10px;
+}
+.btn{
+    width:150px;
+    height:40px;
+    border:none;
+    background:#2a2b2b;
+    color:#eee;
+    font-family:monospace;
+    font-weight: 500;
+}
+.colors{
+    width:60px;
+    height:50px;
+}
+.colors:nth-child(1){
+    background:blue;
+}
+.colors:nth-child(2){
+    background:orange;
+}
+.colors:nth-child(3){
+    background:red;
+}
+.colors:nth-child(4){
+    background:purple;
+}
+.color-p{
+    display:flex;
+    gap:10px;
+}
+

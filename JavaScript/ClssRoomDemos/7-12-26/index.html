@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="css/style.css" rel="stylesheet"/>
+</head>
+<body id="bdy">
+
+    <!-- <select onchange="addColor()" id="select">
+        <option value="red">red</option>
+        <option value="blue">blue</option>
+        <option value="green">green</option>
+    </select> -->
+
+
+    <!-- <div class="element" onclick="changeBG(this)"></div>
+    <div class="element" onclick="changeBG(this)"></div>
+    <div class="element" onclick="changeBG(this)"></div>
+    <div class="element" onclick="changeBG(this)"></div>
+    <div class="element" onclick="changeBG(this)"></div>
+    <div class="element" onclick="changeBG(this)"></div>
+    <div class="element" onclick="changeBG(this)"></div>
+    <div class="element" onclick="changeBG(this)"></div>
+    <div class="element" onclick="changeBG(this)"></div>
+    <div class="element" onclick="changeBG(this)"></div> -->
+
+
+    <input type="text" onkeydown="addBg(this)" onkeyup="removeBg(this)" onkeypress="toggleBg(this)" id="uname" placeholder="Enter your name"/>
+    <button class="btn" onclick="getName()">Add name +</button>
+    <div id="name-holder"></div>
+    <select id="fonts" onchange="addFont(this)">
+        <option value="serif">serif</option>
+        <option value="sans-serif">sans-serif</option>
+        <option value="monospace">monospace</option>
+        <option value="cursive">cursive</option>
+    </select>
+
+    <div class="color-p">
+    <div class="colors" onclick="fetchColor(this)">blue</div>
+    <div class="colors" onclick="fetchColor(this)">orange</div>
+    <div class="colors" onclick="fetchColor(this)">red</div>
+    <div class="colors" onclick="fetchColor(this)">purple</div>
+    </div>
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>
