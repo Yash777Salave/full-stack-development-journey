@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <section>
+      <p class="heading">Estimate Generator</p>
+      <form class="form-mainContainer">
+        <div class="input-boxContainer">
+          <input
+            placeholder="Customer Name"
+            class="input-box"
+            type="text"
+            id="name-input"
+            required
+          />
+          <p id="error" class="error"></p>
+          <input
+            placeholder="Mobile Number"
+            class="input-box"
+            type="tel"
+            id="number-input"
+          />
+          <p id="error-number" class="error"></p>
+          <input placeholder="Brand" class="input-box" />
+          <div class="dropDown-container">
+            <select class="input-box" id="Device-Type">
+              <option>Device Type</option>
+              <option>Laptop</option>
+              <option>Desktop</option>
+              <option>Printer</option>
+            </select>
+            <select class="input-box" id="Service-Type">
+              <option>Service Type</option>
+              <option value="300">Basic Diagnosis</option>
+              <option value="800">Software Service</option>
+              <option value="1,500">Hardware Repair</option>
+            </select>
+          </div>
+          <select class="input-box dropDown" id="Urgency">
+            <option>Urgency</option>
+            <option>Normal</option>
+            <option>Urgent</option>
+          </select>
+          <div id="liveCount" class="liveCount"></div>
+          <textarea
+            placeholder="Problem Description"
+            class="input-box"
+            id="text-area"
+            onkeypress="handleCount(event)"
+          ></textarea>
+          <p id="error-textArea" class="error"></p>
+        </div>
+        <div class="button-container">
+          <button
+            class="buttons"
+            onclick="showRules()"
+            type="button"
+            id="rulesButton"
+          >
+            Show Service Rules
+          </button>
+          <button
+            class="buttons"
+            onclick="
+              nameValidation();
+              numberValidation();
+              textAreaValidation();
+              calculateEstimate();
+            "
+            type="button"
+          >
+            Generate Estimate
+          </button>
+          <button class="buttons" type="reset">Clear Form</button>
+        </div>
+      </form>
+      <div id="rules"></div>
+      <div id="estimate"></div>
+    </section>
+
+    <script src="javaScript/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <section class="p-4">
+      <div>
+        <div class="input-box-container">
+          <input placeholder="Name" type="text" class="input-box" id="name" />
+          <input
+            placeholder="Gender"
+            type="text"
+            class="input-box"
+            id="gender"
+          />
+        </div>
+        <button class="button" id="btn" onclick="printInfo()">Add</button>
+        <div class="display-board" id="displayBoard"></div>
+        <div class="progressBarCOntainer">
+          <div class="paddingProgressBar">
+            <label>Padding</label>
+            <input
+              type="range"
+              min="0"
+              max="100"
+              value="50"
+              class="progressBar"
+              id="paddingRange"
+              onchange="onChangePadding()"
+            />
+          </div>
+          <div class="paddingProgressBar">
+            <label>Border Radius</label>
+            <input
+              type="range"
+              min="0"
+              max="100"
+              value="50"
+              class="progressBar"
+              onchange="onChangeBorder()"
+              id="borderWidth"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="selects w-25">
+        <select onchange="changeBorder(this)" id="borders">
+          <option value="solid">solid</option>
+          <option value="dashed">dashed</option>
+          <option value="dotted">dotted</option>
+          <option value="double">double</option>
+          <option value="groove">groove</option>
+          <option value="ridge">ridge</option>
+        </select>
+        <select onchange="changeFont(this)" id="fonts">
+          <option value="cursive">cursive</option>
+          <option value="fantasy">fantasy</option>
+          <option value="monospace">monospace</option>
+          <option value="sans-serif">sans-serif</option>
+        </select>
+      </div>
+    </section>
+
+    <script src="javaScript/script.js"></script>
+  </body>
+</html>

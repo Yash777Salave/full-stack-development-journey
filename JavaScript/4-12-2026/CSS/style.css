@@ -1,0 +1,17 @@
+.input-box {
+  width: 250px;
+  height: 20px;
+}
+.btn {
+  width: 90px;
+  height: 30px;
+  border: none;
+  background: grey;
+  border-radius: 9px;
+}
+.board-box {
+  height: 50px;
+  width: 200px;
+  border: 1px solid black;
+  margin: 50px 0;
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <section>
+      <body>
+        <form class="form">
+          <input placeholder="Name" class="input-box" type="text" id="name" />
+          <div id="nameError" class="errorMSG"></div>
+          <input
+            placeholder="email"
+            class="input-box"
+            type="email"
+            id="email"
+          />
+          <input
+            placeholder="Password"
+            class="input-box"
+            type="password"
+            id="pass"
+          />
+          <button
+            class="button"
+            type="submit"
+            id="btn"
+            onclick="handleSubmit()"
+          >
+            Submit
+          </button>
+        </form>
+      </body>
+    </section>
+
+    <script src="javaScript/script.js"></script>
+  </body>
+</html>
